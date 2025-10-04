@@ -1,0 +1,44 @@
+[0.032s] Invoking command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/devcon/mecanumrobot_ws/build/mecanum_robot -- -j8 -l8
+[0.109s] Invoked command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/devcon/mecanumrobot_ws/build/mecanum_robot -- -j8 -l8
+[0.128s] Invoking command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/devcon/mecanumrobot_ws/build/mecanum_robot
+[0.141s] -- Install configuration: ""
+[0.141s] -- Execute custom install script
+[0.142s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/config/diff_drive.yaml
+[0.143s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/launch/display_fake.launch.py
+[0.143s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/launch/display_gazebo.launch.py
+[0.143s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/launch/display_rviz.launch.py
+[0.144s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/base_link.STL
+[0.144s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/base_link_v0.STL
+[0.144s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/base_link_v1.STL
+[0.145s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/base_link_v3.STL
+[0.145s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/caster_v3.STL
+[0.145s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/imu_v3.STL
+[0.145s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/left_wheel_v3.STL
+[0.145s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/lidar_link.STL
+[0.145s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/lidar_link_v0.STL
+[0.146s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/lidar_link_v1.STL
+[0.146s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/lidar_v3.STL
+[0.146s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/meshes/right_wheel_v3.STL
+[0.146s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/urdf/Mecanum_Robot.csv
+[0.147s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/urdf/Mecanum_Robot.urdf
+[0.147s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/urdf/MobileRobot_V1.SLDASM.csv
+[0.147s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/urdf/MobileRobot_V1.SLDASM.urdf
+[0.147s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/urdf/realrobot.csv
+[0.147s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/urdf/realrobot.urdf
+[0.148s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/urdf/v0Mecanum_Robot.urdf
+[0.148s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/ament_index/resource_index/package_run_dependencies/mecanum_robot
+[0.148s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/ament_index/resource_index/parent_prefix_path/mecanum_robot
+[0.148s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/environment/ament_prefix_path.sh
+[0.149s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/environment/ament_prefix_path.dsv
+[0.149s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/environment/path.sh
+[0.149s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/environment/path.dsv
+[0.150s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/local_setup.bash
+[0.150s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/local_setup.sh
+[0.150s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/local_setup.zsh
+[0.150s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/local_setup.dsv
+[0.151s] -- Symlinking: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/package.dsv
+[0.162s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/ament_index/resource_index/packages/mecanum_robot
+[0.162s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/cmake/mecanum_robotConfig.cmake
+[0.162s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/cmake/mecanum_robotConfig-version.cmake
+[0.162s] -- Up-to-date symlink: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/package.xml
+[0.166s] Invoked command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/devcon/mecanumrobot_ws/build/mecanum_robot

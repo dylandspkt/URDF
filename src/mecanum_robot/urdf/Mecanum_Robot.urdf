@@ -1,0 +1,83 @@
+
+<robot name="mecanum_robot">
+
+  <!-- ===== base_link ===== -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1.0"/>
+      <inertia ixx="0.1" iyy="0.1" izz="0.1"
+               ixy="0.0" ixz="0.0" iyz="0.0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mecanum_robot/meshes/base_link.STL"/>
+      </geometry>
+      <material name="gray">
+        <color rgba="0.7 0.7 0.7 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mecanum_robot/meshes/base_link.STL"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- ===== ví dụ 1 bánh trước trái ===== -->
+  <link name="wheel_fl_Link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mecanum_robot/meshes/wheel_fl_Link.STL"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mecanum_robot/meshes/wheel_fl_Link.STL"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="wheel_fl_joint" type="continuous">
+    <origin xyz="0.065309 0.10541 -0.013" rpy="1.5708 0 -0.026439"/>
+    <parent link="base_link"/>
+    <child link="wheel_fl_Link"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <!-- ===== thêm các link/joint khác (fr, rl, rr, lidar) y như bạn đã có ===== -->
+  <!-- ... copy từ file bạn gửi ban đầu ... -->
+
+  <!-- ===== plugin Gazebo ROS2 Control ===== -->
+  <gazebo>
+    <plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+      <ros>
+        <namespace>/</namespace>
+      </ros>
+      <robot_sim_type>gazebo_ros2_control/DefaultRobotHWSim</robot_sim_type>
+    </plugin>
+  </gazebo>
+
+  <!-- friction cho bánh xe -->
+  <gazebo reference="wheel_fl_Link">
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="wheel_fr_Link">
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="wheel_rl_Link">
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="wheel_rr_Link">
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+  </gazebo>
+
+</robot>

@@ -1,0 +1,100 @@
+<?xml version="1.0"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="realrobot">
+  <link
+    name="base_link_v1">
+    <inertial>
+      <origin
+        xyz="-1.44769389672457E-17 6.45881862155797E-05 -0.0509984130133395"
+        rpy="0 0 0" />
+      <mass
+        value="5.33983868682019" />
+      <inertia
+        ixx="0.0279236592316511"
+        ixy="7.75464720810905E-19"
+        ixz="-1.52924085102984E-18"
+        iyy="0.025599863612715"
+        iyz="8.74368908288815E-07"
+        izz="0.0439589046167397" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://mecanum_robot/meshes/base_link_v1_v1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://mecanum_robot/meshes/base_link_v1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="lidar_link_v1">
+    <inertial>
+      <origin
+        xyz="-1.46055697659339E-19 0 0.0287300037856315"
+        rpy="0 0 0" />
+      <mass
+        value="0.220717086172636" />
+      <inertia
+        ixx="0.000127935925961408"
+        ixy="-1.31810324119411E-37"
+        ixz="4.49801297303125E-21"
+        iyy="0.000127916291007323"
+        iyz="-3.56323399367607E-37"
+        izz="0.000134674527796518" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://mecanum_robot/meshes/lidar_link_v1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://mecanum_robot/meshes/lidar_link_v1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lidar_joint"
+    type="fixed">
+    <origin
+      xyz="0 0.091888 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link_v1" />
+    <child
+      link="lidar_link_v1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>

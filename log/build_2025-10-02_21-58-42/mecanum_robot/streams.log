@@ -1,0 +1,26 @@
+[0.113s] Invoking command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/devcon/mecanumrobot_ws/build/mecanum_robot -- -j8 -l8
+[0.977s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.361s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.499s] -- Found urdf_tutorial: 1.1.0 (/opt/ros/humble/share/urdf_tutorial/cmake)
+[1.516s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.768s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.776s] -- Added test 'lint_cmake' to check CMake code style
+[1.779s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.790s] -- Added test 'xmllint' to check XML markup files
+[1.796s] -- Configuring done
+[1.808s] -- Generating done
+[1.811s] -- Build files have been written to: /home/devcon/mecanumrobot_ws/build/mecanum_robot
+[1.837s] Invoked command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/devcon/mecanumrobot_ws/build/mecanum_robot -- -j8 -l8
+[1.850s] Invoking command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/devcon/mecanumrobot_ws/build/mecanum_robot
+[1.864s] -- Install configuration: ""
+[1.868s] -- Execute custom install script
+[1.869s] -- Symlinking: /home/devcon/mecanumrobot_ws/install/mecanum_robot/share/mecanum_robot/relay_odom.py
+[1.906s] [31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:204 (message):
+[1.906s]   ament_cmake_symlink_install_programs() can't find
+[1.907s]   '/home/devcon/mecanumrobot_ws/src/mecanum_robot/DIRECTORY'
+[1.907s] Call Stack (most recent call first):
+[1.907s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:314 (ament_cmake_symlink_install_programs)
+[1.907s]   cmake_install.cmake:46 (include)
+[1.907s] 
+[1.907s] [0m
+[1.909s] Invoked command in '/home/devcon/mecanumrobot_ws/build/mecanum_robot' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/devcon/slamtec_c1_techdiffbot/bumperbot_ws/install/bumperbot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/devcon/mecanumrobot_ws/build/mecanum_robot
